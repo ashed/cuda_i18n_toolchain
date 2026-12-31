@@ -1,6 +1,6 @@
 # CudaText i18n Toolchain
 
-Author: ashed <craysy@gmail.com>
+Author: ashed <ashed@github.com>
 Plugin homepage: https://github.com/ashed/cuda_i18n_toolchain/
 License: MIT
 
